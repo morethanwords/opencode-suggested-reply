@@ -1,0 +1,36 @@
+{
+  "name": "opencode-suggested-reply",
+  "version": "0.1.0",
+  "description": "Your likely next message in the OpenCode Desktop composer, written by the server as soon as an answer ends and learned from how you replied before",
+  "keywords": ["opencode", "opencode-plugin", "opencode-desktop", "next-prompt", "prompt-suggestions", "suggested-reply", "ghost-text"],
+  "license": "MIT",
+  "repository": {"type": "git", "url": "git+https://github.com/morethanwords/opencode-suggested-reply.git"},
+  "homepage": "https://github.com/morethanwords/opencode-suggested-reply#readme",
+  "bugs": {"url": "https://github.com/morethanwords/opencode-suggested-reply/issues"},
+  "type": "module",
+  "exports": {
+    "./server": "./src/server.ts",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": ["src", "gui/init.ts", "gui/plugin.toml"],
+  "engines": {"opencode": ">=2.6.7"},
+  "scripts": {
+    "typecheck": "tsc --noEmit -p . && tsc --noEmit -p gui",
+    "test": "node --test test/*.test.ts",
+    "test:server": "node test/real/server.mjs",
+    "test:desktop": "node test/real/desktop.mjs",
+    "prepublishOnly": "npm run typecheck && npm test"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.6.7"
+  },
+  "peerDependenciesMeta": {
+    "@opencode/plugin": {"optional": true}
+  },
+  "devDependencies": {
+    "@opencode/client": "2.6.7",
+    "@opencode/plugin": "2.6.7",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3"
+  }
+}
