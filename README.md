@@ -3,7 +3,7 @@
 The message you are likely to send next, in grey in the empty composer of [OpenCode](https://opencode.ai) Desktop.
 **Tab** fills it in, **Enter** sends it, your own text replaces it.
 
-![The composer suggests "Yes, commit it" after the agent asked whether to commit](https://raw.githubusercontent.com/morethanwords/opencode-suggested-reply/HEAD/screenshot.png)
+![The agent asks whether to commit, "Yes, commit it" appears in grey in the composer, Tab fills it in and Enter sends it](https://raw.githubusercontent.com/morethanwords/opencode-suggested-reply/HEAD/demo.gif)
 
 - **Ready before you look.** The server writes the suggestion the moment an answer ends, even with no client open.
 - **Learns from you.** It looks at how you replied to similar answers before, in any project: which steps you really ask
